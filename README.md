@@ -1,4 +1,6 @@
-# Hi there, I'm Yogesh B N 👋
+![Profile Views](https://komarev.com/ghpvc/?username=Yogeshbn2008&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+
+# Hi there, I'm Yogesh B N 
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Yogesh__B__N-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Yogesh_B_N/)
 [![GitHub](https://img.shields.io/badge/GitHub-Yogeshbn2008-2ea44f?style=for-the-badge&logo=github)](https://github.com/Yogeshbn2008)
@@ -7,7 +9,7 @@ Passionate developer actively sharpening problem-solving, data structures, and a
 
 ---
 
-### 📊 DSA Progress & Problem Solving
+###  DSA Progress & Problem Solving
 
 <div align="center">
   <a href="https://leetcode.com/u/Yogesh_B_N/" target="_blank">
@@ -27,10 +29,10 @@ Passionate developer actively sharpening problem-solving, data structures, and a
   </a>
 </div>
 
-- 🏆 **Global Standing**: Ranked **#212,748** globally on LeetCode (Top **~1.5%** worldwide)
-- 🎯 **Milestone Achieved**: **500+ Problems Solved** (`320` Easy • `228` Medium • `26` Hard)
-- ⚡ **Focus Areas**: Arrays, Dynamic Programming, Trees, Graphs & System Optimization
-- 🔄 **Consistency**: Continuous problem solving tracked live via the 52-week activity heatmap
+-  **Global Standing**: Ranked **#212,748** globally on LeetCode (Top **~1.5%** worldwide)
+-  **Milestone Achieved**: **500+ Problems Solved** (`320` Easy • `228` Medium • `26` Hard)
+-  **Focus Areas**: Arrays, Dynamic Programming, Trees, Graphs & System Optimization
+-  **Consistency**: Continuous problem solving tracked live via the 52-week activity heatmap
 
 ---
 
